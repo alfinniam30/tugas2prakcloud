@@ -1,0 +1,34 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form {
+    width: 400px;
+    margin: auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.note {
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 400px;
+    border-radius: 8px;
+}
